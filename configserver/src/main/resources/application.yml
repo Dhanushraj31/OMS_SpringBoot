@@ -1,0 +1,13 @@
+spring:
+  application:
+    name: configserver
+  profiles:
+    active: native
+  cloud:
+    config:
+      server:
+        native:
+          search-locations: file:///C:\Users\manid\Desktop\Order Microservice SB Project\configserver\src\main\resources\config-repo
+
+server:
+  port: 8888
